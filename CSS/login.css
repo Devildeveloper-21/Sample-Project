@@ -19,7 +19,7 @@ body {
 /* Container */
 .login-container,
 .create-account-container,
-.forgot-password-conatiner {
+.forgot-password-container {
   background: #fff;
   padding: 1.5rem;
   border-radius: 8px;
@@ -43,7 +43,7 @@ body {
 .input-group label {
   display: block;
   margin-bottom: 6px;
-  color: #555;
+  color: #050505;
   font-size: 0.9rem;
 }
 
@@ -198,5 +198,6 @@ button:hover,
 .name-container-label {
   margin-left: .1rem;
   font-size: 1rem;
+  color: #050505;
   
 }
